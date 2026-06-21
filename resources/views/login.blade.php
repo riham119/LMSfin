@@ -208,14 +208,20 @@ input::placeholder{
 
 <div class="nav">
     <button class="active">Sign In</button>
-    <a href="/signup"><button>Get Started</button></a>
+
+    
+
+    
+    <a href="{{ route('cours') }}">
+    <button>Get Started</button>
+</a>
 </div>
 
 <form class="container" method="POST" action="/loginUser">
     @csrf
 
     <div class="left">
-        <div class="logo"><span>🎓</span> EduLearn</div>
+        <div class="logo"> CodeMaster </div>
 
         <div class="illustration">
             <img src="https://media.istockphoto.com/id/2180206266/photo/online-education-concept-e-learning-or-e-library.jpg" alt="Education">
@@ -241,7 +247,10 @@ input::placeholder{
             <input type="password" name="password" placeholder="Password">
         </div>
 
-        <button type="submit" class="btn">Sign In</button>
+        <button type="button" class="btn"
+        onclick="location.href='{{ route('cours') }}'">
+    Sign In
+</button>
 
         <div class="social">
             <button type="button">Google</button>

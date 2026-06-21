@@ -242,8 +242,8 @@ input::placeholder{
     <div class="left">
 
         <div class="logo">
-            <span>🎓</span>
-            EduLearn
+           
+            CodeMaster
         </div>
 
         <div class="illustration">

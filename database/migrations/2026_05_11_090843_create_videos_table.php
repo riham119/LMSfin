@@ -27,6 +27,8 @@ class CreateVideosTable extends Migration
       
         $table->text('description')->nullable();
 
+        $table->string('duration')->nullable();
+
         });
     }
 

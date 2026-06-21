@@ -311,6 +311,7 @@
   transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
   box-shadow: 0 4px 16px rgba(124, 58, 237, 0.35);
   flex-shrink: 0;
+  text-decoration :none ;
 }
 .start-btn:hover {
   background: #8b5cf6;
@@ -506,6 +507,9 @@
     border-bottom: 1px solid rgba(255,255,255,.08);
     padding: 12px 0; position: sticky; top: 0; z-index: 40;
     transition: box-shadow .3s;
+    a {
+  text-decoration: none;
+}
   }
   .filter-bar.shadow { box-shadow: 0 4px 24px rgba(0,0,0,.4); }
   .filter-inner {
@@ -575,7 +579,7 @@
     .nav-links { display: none; }
   }
   
-/* ── Course Card ── */
+
 
 
 
@@ -625,78 +629,181 @@
     .hero-stats             { gap: 20px; padding: 16px; }
     .hero-stat .val         { font-size: 20px; }
   }
+    
+   .navbar {
+      position: fixed; top: 0; left: 0; right: 0; height: 64px;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 32px; z-index: 100;
+      background: rgba(0, 0, 0, 0.1); backdrop-filter: blur(120vh);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .nav-logo { font-weight: 800; font-size: 20px; color: #fff; letter-spacing: -0.5px; }
+    .nav-logo span { color: #c4b5fd; }
+    .nav-links { display: flex; gap: 32px; list-style: none; }
+    .nav-links a { color: #9ca3af; text-decoration: none; font-size: 14px; font-weight: 500; transition: color 0.2s; }
+    .nav-links a:hover { color: #a78bfa; }
+    .nav-right { display: flex; align-items: center; gap: 16px; }
+    .btn-nav { padding: 8px 20px; border-radius: 10px; font-size: 13px; font-weight: 600; border: none; cursor: pointer; white-space: nowrap; transition: all 0.2s; }
+    .btn-nav-primary { color: #fff; background: linear-gradient(135deg, #7c3aed, #4f46e5); }
+    .btn-nav-primary:hover { transform: scale(1.05); }
+    .hero-search{
+    position: relative;
+    width: 500px;
+}
+
+.hero-search input{
+    width: 100%;
+    padding: 15px 120px 15px 50px;
+    border-radius: 50px;
+    border: 1px solid #6388cc93;
+    background-color: #0f1a2e93;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-icon{
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-size: 20px;
+}
+
+.search-btn{
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    background-color: #6388cc;
+    border: none;
+    color: white;
+
+    padding: 8px 18px;
+    border-radius: 30px;
+
+    cursor: pointer;
+    font-size: 14px;
+}
+
+
+
 </style>
 </head>
 <body>
   <!-- ══════════════ NAVBAR ══════════════ -->
-  <nav id="navbar">
-    <img class="nav-logo"
-         src="https://readdy.ai/api/search-image?query=modern minimalist logo design for a coding education platform called CodeLearn featuring a stylized code slash symbol inside a rounded square with purple gradient background from deep violet to magenta on a dark navy background clean geometric vector style professional tech branding high quality crisp edges&width=512&height=512&seq=codelearn-logo&orientation=squarish
-"
-         alt="EduLearn" />
+  
+    <nav class="navbar">
+    <div style="margin-top:10px;" class="nav-logo">Code<span>Master</span></div>
     <ul class="nav-links">
-      <li><a href="#">Home</a></li>
-      <li><a href="#courses-page" class="active">
-            <i class="ri-book-open-line"></i> Courses</a></li>
-      <li><a href="#">Features</a></li>
-      <li><a href="#">Contact</a></li>
+      <li><a href="/home">Home</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
+    
     <div class="nav-right">
-      <button class="user-btn">
-        <div class="avatar">R</div>
-        rihamjohari81
-        <i class="ri-arrow-down-s-line"></i>
-      </button>
+     
      
     </div>
   </nav>
   <!-- ══════════════ COURSES PAGE ══════════════ -->
   <div id="courses-page">
     <!-- Hero -->
+  
     <section class="courses-hero">
-      <div class="blob blob-1"></div>
-      <div class="blob blob-2"></div>
-      <div class="eyebrow">
-        <i class="ri-graduation-cap-line"></i> Expert-Led Courses
-      </div>
-      <h1>Explore <span class="grad-text">Courses</span></h1>
-      <p class="sub">Master programming with expert-led video courses.
-         Pick a language and start building today.</p>
-      <div class="hero-search">
-        <i class="ri-search-line"></i>
-        <input type="text" id="heroSearch"
-               placeholder="Search courses, topics, or instructors…" />
-      </div>
-    </section>
-    <!-- Filter bar -->
-    <div class="filter-bar" id="filterBar">
-      <div class="filter-inner">
-        <div class="pill-bar" id="categoryPills">
-          <button class="pill active" data-cat="All">All</button>
-          <button class="pill" data-cat="Programming">Programming</button>
-          <button class="pill" data-cat="Web Development">Web Development</button>
-          <button class="pill" data-cat="Frontend">Frontend</button>
-          <button class="pill" data-cat="Backend">Backend</button>
-        </div>
-      </div>
+
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <div class="eyebrow">
+        <i class="ri-graduation-cap-line"></i>
+        Expert-Led Courses
     </div>
+
+    <h1>
+        Explore <span class="grad-text">Courses</span>
+    </h1>
+
+    <p class="sub">
+        Master programming with expert-led video courses.
+        Pick a language and start building today.
+    </p>
+
+    <!-- SEARCH FORM -->
+    <form action="{{route('cours')}}" method="GET">
+
+        <div class="hero-search">
+
+            <i  class="ri-search-line"></i>
+
+            <input
+                type="text"
+                id="heroSearch"
+                name="search"
+                placeholder="Search courses..."
+                value="{{ request('search') }}"
+            />
+
+            <button type="submit" class="search-btn">
+        Search
+    </button>
+
+        </div>
+
+    </form>
+
+</section>
+    <!-- Filter bar -->
+ 
+    <div class="filter-bar" id="filterBar">
+  <div class="filter-inner">
+    <div class="pill-bar" id="categoryPills">
+
+      <a href="{{ route('cours') }}"
+         class="pill {{ request('level') ? '' : 'active' }}">
+        All
+      </a>
+
+      <a href="{{ route('cours', ['level' => 'Beginner']) }}"
+         class="pill {{ request('level') == 'Beginner' ? 'active' : '' }}">
+        Beginner
+      </a>
+
+      <a href="{{ route('cours', ['level' => 'Intermediate']) }}"
+         class="pill {{ request('level') == 'Intermediate' ? 'active' : '' }}">
+        Intermediate
+      </a>
+
+      <a href="{{ route('cours', ['level' => 'Advanced']) }}"
+         class="pill {{ request('level') == 'Advanced' ? 'active' : '' }}">
+        Advanced
+      </a>
+
+    </div>
+  </div>
+</div>
     <!-- Main -->
     <main class="courses-main">
       <div class="courses-header">
         <div>
-          <h3><span class="grad-text" id="resultCount">9</span> Courses Found</h3>
+          <h3><span class="grad-text" id="resultCount">
+            {{$courses->count()}}
+          </span> Courses Found</h3>
           <p>Showing all available courses</p>
         </div>
      
       </div>
       <div class="courses-grid" id="coursesGrid">
-        <!-- cards go here — same 9 cards from before -->
+      
 
          
         <!-- Cards from db -->
 
 
-@foreach($courses as $course)
+@foreach($course as $course)
 <div class="course-card glow-hover animate-fade-up" style="--i: {{ $loop->index }}">
 
     <!-- THUMBNAIL -->
@@ -760,10 +867,13 @@
 
             </div>
 
-            <button class="start-btn">
-                <i class="ri-play-fill"></i>
-                Start
-            </button>
+<button class="start-btn">
+   <a href="{{ route('videos.byCourse', $course->idCourse) }}" class="start-btn">
+    <i class="ri-play-fill"></i>
+    Start
+</a>
+</button>
+
 
         </div>
 
@@ -779,7 +889,7 @@
      
     </main>
     <div class="footer-note">
-      &copy; 2026 EduLearn &nbsp;·&nbsp;
+      &copy; 2026 CodeMaster &nbsp;·&nbsp;
       <a href="#">Privacy</a> &nbsp;·&nbsp;
       <a href="#">Terms</a>
     </div>
